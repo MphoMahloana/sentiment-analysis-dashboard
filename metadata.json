@@ -1,0 +1,5 @@
+{
+  "name": "Sentiment Analysis Dashboard",
+  "description": "An interactive web-based sentiment analysis system that helps users understand the emotional tone in text data using Google's Gemini API. It provides multi-class classification, confidence scoring, keyword extraction, and visualizations.",
+  "requestFramePermissions": []
+}
